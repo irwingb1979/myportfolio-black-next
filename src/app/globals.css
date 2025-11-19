@@ -1,0 +1,247 @@
+@import "tailwindcss";
+
+body {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #000;
+    cursor: none;
+}
+
+html.dark body {
+  @apply text-white bg-black;
+}
+
+.logo a {
+    background: #000;
+    color: #fff;
+    font-weight: 700;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-weight: 900;
+    box-shadow: 5px 10px 20px 2px #bdbdbd;
+}
+
+.logo {
+    position: relative;
+}
+
+.logo span {
+    content: "";
+    width: 10px;
+    height: 10px;
+    background: var(--color-primary);
+    position: absolute;
+    right: -15px;
+    bottom: 0;
+}
+
+.contact-bar {
+    @apply text-xl
+}
+
+.contact-bar .contact-text {
+    @apply flex items-center text-2xl
+}
+
+.contact-bar .contact-text span {
+    @apply text-[2rem] ml-2
+}
+
+.contact-bar .socials a {
+    @apply hover:text-gray-300 transition
+}
+
+@theme {
+    --color-primary: #F43B00;
+    --color-secondary: #FFC001;
+}
+
+h1 {
+    letter-spacing: -5px;
+    margin-bottom: 10px;
+}
+
+@layer components {
+
+    a {
+        @apply hover:text-primary transition;
+    }
+
+    h1 {
+        @apply mb-6;
+    }
+
+    h2 {
+        @apply text-5xl/tight font-bold mb-6;
+    }
+
+    h3 {
+        @apply text-3xl font-bold mb-6;
+    }
+
+    h4 {
+        @apply text-2xl font-bold mb-6;
+    }
+
+    nav ul a {
+        @apply px-4 py-2 hover:text-primary transition;
+    }
+
+    nav ul a.featured {
+        @apply bg-black text-white rounded-full px-8 hover:text-primary;
+    }
+
+}
+
+#hero h1 {
+    letter-spacing: -10px;
+}
+
+.years-experience h1 {
+    font-size: 8rem;
+    margin-bottom: 0;
+}
+
+.years-experience h1 span {
+    color: #d9d9d9;
+}
+
+/* .carousel {
+    display: flex;
+    gap: 2rem;
+    width: 3000px;
+    justify-content: space-around;
+} */
+
+.carousel h1 {
+    text-transform: uppercase;
+    font-weight: 900;
+    font-size: 5rem;
+    position: relative;
+}
+
+.carousel h1:after {
+    content: '';
+    width: 30px;
+    height: 30px;
+    background: var(--color-primary);
+    position: absolute;
+    border-radius: 100%;
+    right: -80px;
+    top: 35%;
+}
+
+.project-image {
+    position: relative;
+}
+
+#cta-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:100%;
+}
+
+#cta-banner .banner-content {
+    background: #D9D9D9;
+    background: radial-gradient(circle, rgba(176, 176, 176, 1) 0%, rgba(63, 63, 63, 1) 100%);
+    height: 800px;
+    font-family: var(--font-roboto-condensed), sans-serif;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    text-align: center;
+    width: 10%;
+    height: 100px;
+    padding-top: 5%;
+}
+
+#cta-banner .text-banner,
+#cta-banner .img-banner {
+    opacity: 0;
+}
+
+#cta-banner span {
+    color: var(--color-primary);
+}
+
+#cta-banner img {
+    position: absolute;
+    bottom: -50px;
+    right: 0;
+    left: 0;
+    margin: auto;
+    width: 700px;
+}
+
+#cta-banner .text-1 {
+    font-size: 250px;
+    font-weight: 900;
+    letter-spacing: -10px;
+    text-transform: uppercase;
+    line-height: normal;
+}
+
+#cta-banner .text-2 {
+    font-size: 150px;
+    letter-spacing: -10px;
+    line-height: normal;
+}
+
+#cta-banner .text-3 {
+    font-size: 150px;
+    letter-spacing: -10px;
+    text-transform: uppercase;
+    position: absolute;
+    right: 30%;
+    bottom: -10%;
+}
+.social-footer a {
+    @apply hover:text-gray-300 transition
+}
+#cursor {
+  width: 25px;
+  height: 25px;
+  background: #000;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  transition: transform 0.1s ease-out, background-color 0.2s ease;
+}
+.button-toggle {
+    border-radius: 200px;
+    width: 60px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 5px 10px 20px 2px #bdbdbd;
+    position:relative;
+    cursor: pointer;
+}
+.button-toggle .off {
+    background: white;
+    border-radius: 100px;
+    width: 30px;
+    height: 30px;
+    box-shadow: 2px 4px 10px 1px #bdbdbd;
+    transition: transform 0.3s ease;
+    position:absolute;
+    left:5px;
+}
+.button-toggle .on {
+    background: #000;
+    border-radius: 100px;
+    width: 30px;
+    height: 30px;
+    box-shadow: 2px 4px 10px 1px #bdbdbd;
+    transition: transform 0.3s ease;
+    position:absolute;
+    right:5px;
+}
