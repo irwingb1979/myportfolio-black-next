@@ -6,8 +6,7 @@ The site fetches content dynamically using the WordPress REST API.
 ---
 
 ## 🔗 Live Demo  
-👉 **https://tudominio.com**  
-*(Replace with your real demo URL)*
+👉 **https://portfolio-nextjs-irwinbor.netlify.app/**  
 
 ---
 
